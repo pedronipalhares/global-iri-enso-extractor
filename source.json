@@ -1,0 +1,22 @@
+{
+  "name": "Global · IRI ENSO",
+  "hosts": [
+    "www.cpc.ncep.noaa.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "global_iri_enso",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "GLOBAL_CLIMATE_ENSO_FORECAST.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
